@@ -1,0 +1,39 @@
+Verificar edad
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package verificar.edades;
+
+import java.util.Scanner;
+
+/**
+ *
+ * @author enriq
+ */
+public class VerificarEdades {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+         Scanner scanner = new Scanner(System.in);
+        System.out.print("Ingrese la edad: ");
+        int edad = scanner.nextInt();
+
+        if (esElegibleParaVotar(edad)) {
+            System.out.println("Es elegible para votar.");
+        } else {
+            System.out.println("No es elegible para votar.");
+        }
+        scanner.close();
+    }
+
+    // Función que devuelve true o false
+    public static boolean esElegibleParaVotar(int edad) {
+        return edad >= 18;
+    }
+}
+Ingrese la edad: 22
+Es elegible para votar.
+BUILD SUCCESSFUL (total time: 3 seconds)
